@@ -1,0 +1,31 @@
+To: sangkienatgt@dantri.com.vn
+Subject: Phạm Đức Trí + Bài dự thi Sáng kiến ATGT 2026 - Hệ thống điều tiết đèn chống khóa nút giao
+
+Kính gửi: Ban Tổ chức Cuộc thi Sáng kiến An toàn giao thông Việt Nam năm 2026,
+
+Tôi là Phạm Đức Trí, đại diện nhóm tác giả (Trường Công nghệ thông tin và Truyền thông – Đại học Bách khoa Hà Nội và Trường THPT Chuyên Chu Văn An – Hà Nội), xin gửi hồ sơ tham dự Cuộc thi Sáng kiến An toàn giao thông Việt Nam năm 2026.
+
+1. Thông tin tác phẩm dự thi:
+- Tên tác phẩm: Hệ thống điều tiết đèn chống khóa nút giao bằng công nghệ đo độ chiếm dụng mặt đường qua camera
+- Chủ đề dự thi: Chủ đề 1 – "Đường đông vẫn thông"
+- Khu vực đăng ký dự thi: Khu vực miền Bắc
+- Link bản Demo tương tác trực tuyến (Web Prototype): https://den-biet-nhin-xa-gridlock-demo.vercel.app/
+
+2. Thành phần hồ sơ đính kèm:
+- Đơn đăng ký dự thi: SKATGT-2026-Dieu-Tiet-Den-Chong-Khoa-Nut-Giao-Don-dang-ky.docx
+- Bản mô tả sản phẩm: SKATGT-2026-Dieu-Tiet-Den-Chong-Khoa-Nut-Giao-Ban-mo-ta.docx
+- Bản cam kết quyền sở hữu trí tuệ: SKATGT-2026-Dieu-Tiet-Den-Chong-Khoa-Nut-Giao-Ban-cam-ket.docx
+- Video quay trực tiếp bản Demo Vercel: Demo-Vercel-Den-Chong-Khoa-Nut-Giao.mp4
+- Hình ảnh minh họa: Gridlock-giu-trong-long-nut.png
+
+3. Thông tin liên hệ đại diện nhóm tác giả:
+- Họ và tên: Phạm Đức Trí
+- Số điện thoại: 0972176317 / 0966968706
+- Email: phamductri2107@gmail.com
+- Địa chỉ: 11/274/7 Phú Viên, Bồ Đề, Hà Nội
+
+Nhóm tác giả xin trân trọng cảm ơn Ban Tổ chức và kính mong nhận được phản hồi xác nhận đã tiếp nhận hồ sơ.
+
+Trân trọng,
+Phạm Đức Trí
+Đại diện nhóm tác giả
