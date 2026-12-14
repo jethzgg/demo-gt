@@ -1,0 +1,112 @@
+:root {
+  /* === Layer 1: Primitive Tokens (Light Mode + A/B Street) === */
+  --raw-cream-50: #faf9f6;
+  --raw-cream-100: #f4f3ef;
+  --raw-white: #ffffff;
+  --raw-gray-100: #f3f4f6;
+  --raw-gray-200: #e5e7eb;
+  --raw-gray-300: #cbd5e1;
+  --raw-gray-400: #94a3b8;
+  --raw-gray-500: #5f6672;
+  --raw-gray-600: #4b5563;
+  --raw-gray-900: #111827;
+
+  --raw-red-600: #d93025;
+  --raw-red-700: #b91c1c;
+  --raw-red-50: #fef2f2;
+  --raw-green-600: #16a34a;
+  --raw-green-700: #15803d;
+  --raw-green-50: #ecfdf5;
+  --raw-amber-600: #ea580c;
+  --raw-amber-700: #c2410c;
+  --raw-amber-500: #f59e0b;
+  --raw-amber-50: #fff7ed;
+  --raw-yellow-500: #eab308;
+  --raw-blue-700: #1d4ed8;
+  --raw-blue-500: #2563eb;
+  --raw-blue-50: #eff6ff;
+
+  --raw-space-1: 4px;
+  --raw-space-2: 8px;
+  --raw-space-3: 12px;
+  --raw-space-4: 16px;
+  --raw-space-5: 20px;
+  --raw-space-6: 24px;
+
+  --raw-radius-sm: 6px;
+  --raw-radius-md: 10px;
+  --raw-radius-lg: 16px;
+  --raw-radius-full: 999px;
+
+  /* === Layer 2: Semantic Tokens === */
+  --color-bg: var(--raw-cream-50);
+  --color-surface: var(--raw-white);
+  --color-surface-subtle: var(--raw-cream-100);
+  --color-surface-hud: var(--raw-white);
+  --color-border: var(--raw-gray-200);
+  --color-border-strong: var(--raw-gray-300);
+
+  --color-primary: var(--raw-red-600);
+  --color-primary-hover: var(--raw-red-700);
+  --color-on-primary: var(--raw-white);
+
+  --color-text: var(--raw-gray-900);
+  --color-text-secondary: var(--raw-gray-600);
+  --color-text-muted: var(--raw-gray-500);
+
+  --color-success: var(--raw-green-600);
+  --color-success-text: var(--raw-green-700);
+  --color-success-soft: var(--raw-green-50);
+
+  --color-warning: var(--raw-amber-600);
+  --color-warning-text: var(--raw-amber-700);
+  --color-warning-soft: var(--raw-amber-50);
+
+  --color-danger: var(--raw-red-600);
+  --color-danger-text: var(--raw-red-700);
+  --color-danger-soft: var(--raw-red-50);
+
+  --color-telemetry: var(--raw-blue-700);
+  --color-telemetry-accent: var(--raw-blue-500);
+  --color-telemetry-soft: var(--raw-blue-50);
+
+  --color-neutral-soft: var(--raw-gray-100);
+  --color-ring: var(--raw-gray-900);
+
+  --font-sans: 'Be Vietnam Pro', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --space-1: var(--raw-space-1);
+  --space-2: var(--raw-space-2);
+  --space-3: var(--raw-space-3);
+  --space-4: var(--raw-space-4);
+  --space-5: var(--raw-space-5);
+  --space-6: var(--raw-space-6);
+
+  --radius-sm: var(--raw-radius-sm);
+  --radius-md: var(--raw-radius-md);
+  --radius-lg: var(--raw-radius-lg);
+  --radius-full: var(--raw-radius-full);
+
+  --shadow-sm: 0 1px 3px rgba(17, 24, 39, 0.05);
+  --shadow-md: 0 10px 24px rgba(17, 24, 39, 0.08);
+
+  --dur-fast: 150ms;
+  --dur-base: 220ms;
+  --ease-standard: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* === Layer 3: Component Tokens === */
+  --btn-bg: var(--color-surface);
+  --btn-bg-hover: var(--color-surface-subtle);
+  --btn-bg-active: var(--raw-gray-100);
+  --btn-border: var(--color-border);
+  --btn-border-hover: var(--color-border-strong);
+
+  --btn-active-bg: var(--color-primary);
+  --btn-active-border: var(--color-primary);
+  --btn-active-text: var(--color-on-primary);
+
+  --card-bg: var(--color-surface);
+  --card-border: var(--color-border);
+  --focus-ring: 2px solid var(--color-ring);
+}
